@@ -1,0 +1,8 @@
+body {
+  background-color: blue;
+  background-image: url(https://images.stockcake.com/public/8/0/2/8028e64c-89b5-43e9-b524-d3e920e3c791_large/sea-turtle-swimming-stockcake.jpg);
+background-repeat: no-repeat;
+background-position: top left;
+background-size: cover;
+background-attachment: fixed;
+}
